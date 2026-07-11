@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Waller
+Exec="/home/user/Waller/waller.sh"
+Icon=/home/user//Waller/waller.svg
+Type=Application
+StartupNotify=true
+Comment=Start Waller
